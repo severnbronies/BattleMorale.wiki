@@ -2,6 +2,8 @@
     start:
       - type: set_background
         file: background.png
+      - type: play_music
+        file: music.ogg
       - type: add_npc_message
         text: OwO what's this?
       - type: add_pc_message
