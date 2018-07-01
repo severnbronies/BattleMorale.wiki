@@ -29,7 +29,7 @@
         name: gameover.yaml
     option-1_2:
       - type: add_pc_message
-        text: No, but he might aproach you if you make eye contact...
+        text: No, but he might approach you if you make eye contact...
       - type: add_pc_message
         text: If he does, just ignore him. ;)
       - type: change_npc_mood
